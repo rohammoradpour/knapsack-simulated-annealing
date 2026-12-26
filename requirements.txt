@@ -1,0 +1,5 @@
+# Notebook and standalone comparison dependencies
+matplotlib>=3.7,<4
+pandas>=2.0,<3
+notebook>=7,<8
+ipykernel>=6,<8
