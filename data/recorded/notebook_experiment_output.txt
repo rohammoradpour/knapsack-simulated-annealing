@@ -1,0 +1,129 @@
+--- Notebook cell 18 ---
+ALGORITHM COMPARISON
+=================================================================
+Algorithm                Value       Gap         Quality (%)
+-----------------------------------------------------------------
+Greedy                   1182        0           100.00
+Dynamic Programming      1182        0           100.00
+Simulated Annealing      1182        0           100.00
+-----------------------------------------------------------------
+
+
+--- Notebook cell 22 ---
+SA - 30 INDEPENDENT RUNS
+=============================================
+Number of runs: 30
+Best value: 1182
+Worst value: 1182
+Mean value: 1182
+Median value: 1182.0
+Standard deviation: 0.0
+---------------------------------------------
+Optimal solution: 1182
+Hit count: 30
+Hit rate (%): 100.0
+Average quality (%): 100.0
+Average execution time (seconds): 7.5013
+
+
+--- Notebook cell 28 ---
+EXECUTION TIME COMPARISON
+=======================================================
+Greedy average: 0.0111 ms
+DP average: 0.8356 ms
+SA average: 7501.33 ms
+-------------------------------------------------------
+Note: SA time is averaged over 30 independent runs.
+Greedy and DP times are averaged over 1000 repetitions.
+
+
+--- Notebook cell 32 ---
+Testing T0=50, Cooling Rate=0.99
+Testing T0=50, Cooling Rate=0.995
+Testing T0=100, Cooling Rate=0.99
+Testing T0=100, Cooling Rate=0.995
+
+SENSITIVITY ANALYSIS RESULTS
+=====================================================================================
+T0= 50 | Cooling=0.990 | Best=1182 | Mean=1182.00 | Hit Rate=100.00% | Time=3.32s
+T0= 50 | Cooling=0.995 | Best=1182 | Mean=1182.00 | Hit Rate=100.00% | Time=6.72s
+T0=100 | Cooling=0.990 | Best=1182 | Mean=1182.00 | Hit Rate=100.00% | Time=3.90s
+T0=100 | Cooling=0.995 | Best=1182 | Mean=1182.00 | Hit Rate=100.00% | Time=7.13s
+
+
+--- Notebook cell 37 ---
+
+Testing problem size: 50 items
+Capacity: 195
+Greedy Value: 1956
+DP Optimal Value: 1974
+SA Best Value: 1974
+SA Mean Value: 1974.00
+SA Hit Rate: 100.00%
+SA Average Time: 5.9018 seconds
+
+Testing problem size: 60 items
+Capacity: 268
+Greedy Value: 2477
+DP Optimal Value: 2493
+SA Best Value: 2493
+SA Mean Value: 2493.00
+SA Hit Rate: 100.00%
+SA Average Time: 7.1313 seconds
+
+Testing problem size: 70 items
+Capacity: 296
+Greedy Value: 2819
+DP Optimal Value: 2824
+SA Best Value: 2824
+SA Mean Value: 2824.00
+SA Hit Rate: 100.00%
+SA Average Time: 8.0595 seconds
+
+SCALABILITY EXPERIMENT COMPLETED.
+
+
+--- Notebook cell 41 ---
+=======================================================
+PROJECT VALIDATION RESULTS
+=======================================================
+DP feasibility                      : PASSED
+DP value consistency                : PASSED
+Greedy feasibility                  : PASSED
+Greedy not above DP                 : PASSED
+SA feasibility                      : PASSED
+SA value consistency                : PASSED
+SA weight consistency               : PASSED
+SA not above DP                     : PASSED
+30 runs feasibility                 : PASSED
+30 runs not above DP                : PASSED
+Scalability values valid            : PASSED
+DP matches brute force              : PASSED
+=======================================================
+ALL VALIDATION TESTS PASSED.
+
+
+--- Notebook cell 42 ---
+Best Value: 1182
+Best Weight: 100
+Number of selected items: 18
+Convergence points: 1379
+Recorded events: 110851
+
+First event:
+{'type': 'start', 'step': 0, 'temperature': 100, 'initial_solution': [1, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1, 1, 0, 1, 0, 0, 1, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], 'current_value': 572, 'current_weight': 100, 'best_solution': [1, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1, 1, 0, 1, 0, 0, 1, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], 'best_value': 572}
+
+Last event:
+{'type': 'finish', 'step': 689500, 'temperature': 0.09954703940636299, 'best_solution': [0, 0, 0, 1, 0, 0, 1, 1, 1, 0, 0, 0, 1, 0, 1, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 0, 0, 1, 1, 1, 1, 0, 0, 1, 0, 0, 0, 0, 0, 1, 0, 0], 'best_value': 1182, 'best_weight': 100, 'total_accepted': 109470, 'total_rejected': 580030}
+
+
+--- Notebook cell 43 ---
+========== HISTORY VALIDATION ==========
+Event types: {'start': 1, 'accepted_move': 109470, 'temperature_end': 1379, 'finish': 1}
+Steps are non-decreasing: True
+First event: start
+Last event: finish
+Best value never decreases: True
+Final recorded best: 1182
+Actual SA best: 1182
+========================================

@@ -1,0 +1,2 @@
+runs,best,worst,mean,median,population_stddev,optimal_hits,hit_rate_percent,mean_quality_percent,mean_runtime_seconds
+30,1182,1182,1182,1182,0,30,100,100,7.5013

@@ -1,0 +1,5 @@
+initial_temperature,cooling_rate,best_value,mean_value,hit_rate_percent,mean_runtime_seconds
+50,0.990,1182,1182.00,100.00,3.32
+50,0.995,1182,1182.00,100.00,6.72
+100,0.990,1182,1182.00,100.00,3.90
+100,0.995,1182,1182.00,100.00,7.13

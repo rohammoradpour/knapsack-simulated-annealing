@@ -1,0 +1,4 @@
+algorithm,value,weight,quality_percent,mean_runtime_ms
+Greedy,1182,100,100,0.0111
+Dynamic Programming,1182,100,100,0.8356
+Simulated Annealing,1182,100,100,7501.33

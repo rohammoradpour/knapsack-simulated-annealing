@@ -1,0 +1,4 @@
+num_items,capacity,greedy_value,dp_value,sa_best,sa_mean,sa_hit_rate_percent,sa_mean_runtime_seconds
+50,195,1956,1974,1974,1974.00,100.00,5.9018
+60,268,2477,2493,2493,2493.00,100.00,7.1313
+70,296,2819,2824,2824,2824.00,100.00,8.0595
